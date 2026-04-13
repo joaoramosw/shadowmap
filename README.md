@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ShadowMap
 
-## Getting Started
+MVP funcional em Next.js para demonstrar um mapa interativo de zonas de calor urbano e pontos de baixa arborização na Grande Salvador, com foco em Salvador, Camaçari, Lauro de Freitas e Simões Filho.
 
-First, run the development server:
+## Stack
+
+- Next.js 16
+- TypeScript
+- Tailwind CSS 4
+- React Leaflet / Leaflet
+
+## Funcionalidades do MVP
+
+- Mapa centralizado na região metropolitana de Salvador
+- Zonas de calor renderizadas com intensidades visuais
+- Pontos críticos carregados de `JSON` local
+- Filtros por cidade, tipo de ocorrência e criticidade
+- Visualização de detalhes ao clicar nos pontos
+- Cadastro de novo ponto pelo painel lateral, com coordenadas capturadas pelo clique no mapa
+- Legenda visual de zonas e marcadores
+- Lista resumida dos pontos mais críticos
+
+## Executar localmente
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+A aplicação ficará disponível em `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Estrutura principal
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/page.tsx`
+- `components/MapView.tsx`
+- `components/HeatZoneLayer.tsx`
+- `components/PointMarkers.tsx`
+- `components/PointForm.tsx`
+- `components/Sidebar.tsx`
+- `components/FiltersBar.tsx`
+- `components/Legend.tsx`
+- `data/points.json`
+- `data/heatZones.json`
+- `types/index.ts`
+- `lib/utils.ts`
 
-## Learn More
+## Deploy
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+O projeto está pronto para deploy na Vercel sem dependências extras além do fluxo padrão de build do Next.js.
