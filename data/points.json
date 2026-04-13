@@ -8,19 +8,19 @@
     "heatLevel": "high",
     "shadeLevel": "low",
     "issueType": "low_tree_cover",
-    "description": "Trecho com alta impermeabilizacao do solo e poucas arvores no entorno da via principal.",
+    "description": "Trecho com alta impermeabilização do solo e poucas árvores no entorno da via principal.",
     "priority": "high"
   },
   {
     "id": "ssa-2",
     "city": "Salvador",
-    "neighborhood": "Itapua",
+    "neighborhood": "Itapuã",
     "lat": -12.9444,
     "lng": -38.3627,
     "heatLevel": "extreme",
     "shadeLevel": "none",
     "issueType": "exposed_transit_stop",
-    "description": "Parada de onibus com intensa incidencia solar durante a tarde e sem cobertura vegetal proxima.",
+    "description": "Parada de ônibus com intensa incidência solar durante a tarde e sem cobertura vegetal próxima.",
     "priority": "critical"
   },
   {
@@ -32,7 +32,7 @@
     "heatLevel": "high",
     "shadeLevel": "none",
     "issueType": "school_route",
-    "description": "Rota de estudantes com longos percursos em calcadas pouco arborizadas e superficies muito quentes.",
+    "description": "Rota de estudantes com longos percursos em calçadas pouco arborizadas e superfícies muito quentes.",
     "priority": "critical"
   },
   {
@@ -44,7 +44,7 @@
     "heatLevel": "high",
     "shadeLevel": "low",
     "issueType": "heat_island",
-    "description": "Concentracao de edificacoes e piso rigido elevando a temperatura superficial em horario comercial.",
+    "description": "Concentração de edificações e piso rígido elevando a temperatura superficial em horário comercial.",
     "priority": "high"
   },
   {
@@ -56,7 +56,7 @@
     "heatLevel": "medium",
     "shadeLevel": "low",
     "issueType": "paved_open_area",
-    "description": "Area de expansao urbana com largos trechos pavimentados, pouca sombra e baixa permeabilidade.",
+    "description": "Área de expansão urbana com largos trechos pavimentados, pouca sombra e baixa permeabilidade.",
     "priority": "medium"
   },
   {
@@ -68,7 +68,7 @@
     "heatLevel": "high",
     "shadeLevel": "none",
     "issueType": "low_tree_cover",
-    "description": "Corredor viario com arborizacao esparsa e alta sensacao termica em horario de pico.",
+    "description": "Corredor viário com arborização esparsa e alta sensação térmica em horário de pico.",
     "priority": "high"
   },
   {
@@ -92,7 +92,7 @@
     "heatLevel": "extreme",
     "shadeLevel": "none",
     "issueType": "paved_open_area",
-    "description": "Area industrial com extensas superficies asfaltadas e ausencia quase total de sombra.",
+    "description": "Área industrial com extensas superfícies asfaltadas e ausência quase total de sombra.",
     "priority": "critical"
   },
   {
@@ -104,7 +104,7 @@
     "heatLevel": "medium",
     "shadeLevel": "low",
     "issueType": "school_route",
-    "description": "Eixo de deslocamento escolar com poucas arvores e desconforto termico recorrente.",
+    "description": "Eixo de deslocamento escolar com poucas árvores e desconforto térmico recorrente.",
     "priority": "high"
   }
 ]

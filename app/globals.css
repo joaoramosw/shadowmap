@@ -55,6 +55,9 @@ textarea {
   width: 100%;
   background: #dfe7dc;
   font-family: inherit;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: contain;
 }
 
 .leaflet-control-zoom {
@@ -81,6 +84,13 @@ textarea {
   background: rgba(24, 49, 39, 0.9);
   color: #f5f8f4;
   box-shadow: var(--shadow);
+}
+
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom,
+.leaflet-control {
+  touch-action: none;
 }
 
 .glass-panel {

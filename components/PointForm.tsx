@@ -15,7 +15,14 @@ import {
   PRIORITY_OPTIONS,
   SHADE_LEVEL_OPTIONS,
 } from "@/lib/utils";
-import type { City, HeatLevel, IssueType, PointFormValues, Priority, ShadeLevel } from "@/types";
+import type {
+  City,
+  HeatLevel,
+  IssueType,
+  PointFormValues,
+  Priority,
+  ShadeLevel,
+} from "@/types";
 
 interface PointFormProps {
   draftLocation: { lat: number; lng: number } | null;
@@ -110,7 +117,7 @@ export default function PointForm({
           <input
             required
             className={fieldClassName}
-            placeholder="Ex.: Itapua"
+            placeholder="Ex.: Itapuã"
             value={values.neighborhood}
             onChange={(event) => updateField("neighborhood", event.target.value)}
           />

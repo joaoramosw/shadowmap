@@ -35,11 +35,16 @@ export default function MapView({
   onMapPick,
 }: MapViewProps) {
   return (
-    <div className="h-full min-h-[62vh] overflow-hidden rounded-[26px]">
+    <div className="h-full min-h-[64svh] overflow-hidden rounded-[26px] md:min-h-[62vh]">
       <MapContainer
         center={DEFAULT_MAP_CENTER}
         zoom={DEFAULT_MAP_ZOOM}
         zoomControl={false}
+        attributionControl={false}
+        doubleClickZoom
+        dragging
+        scrollWheelZoom
+        touchZoom
         className="h-full w-full"
       >
         <TileLayer
